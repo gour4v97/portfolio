@@ -10,4 +10,4 @@ A single-file static portfolio: `index.html` is the whole site — markup, CSS a
 
 ## Deploy
 
-Vercel auto-deploys `main` to https://portfolio-public-inky.vercel.app. No build step — the file is served as-is.
+GitHub Pages serves `main` at https://gour4v97.github.io/portfolio/. No build step — the file is served as-is.
